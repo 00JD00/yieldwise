@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings for the public Yieldwise site.
+# Publish: copy this folder's files to the public repository that hosts the site (see docs/AppStore.md).
+title: Yieldwise
+description: Dividend portfolio tracker for iPhone and iPad
+theme: jekyll-theme-primer
